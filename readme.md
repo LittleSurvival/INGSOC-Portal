@@ -1,6 +1,6 @@
 # Official INGSOC Government Web Portal
 
-**LIVE SITE:** [https://<your-username>.github.io/<your-repository-name>/](https://<your-username>.github.io/<your-repository-name>/)
+**LIVE SITE:** [https://littlesurvival.github.io/INGSOC-Portal/](https://littlesurvival.github.io/INGSOC-Portal/)
 
 ---
 
