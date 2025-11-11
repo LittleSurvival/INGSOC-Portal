@@ -130,7 +130,8 @@
 
 .gallery-item {
     position: relative;
-    overflow: hidden;
+    overflow-y: auto;
+    height: auto;
     cursor: pointer;
 }
 
@@ -279,7 +280,8 @@ body {
     flex-grow: 1;
     padding: 2rem;
     position: relative;
-    overflow: hidden;
+    overflow-y: auto;
+    height: auto;
 }
 
 #background-canvas {
@@ -448,7 +450,8 @@ body {
 
 .polaroid-switcher {
     position: relative;
-    overflow: hidden;
+    overflow-y: auto;
+    height: auto;
 }
 
 .polaroid-switcher::before {
