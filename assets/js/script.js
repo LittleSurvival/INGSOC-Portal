@@ -199,7 +199,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     
     // trigger jumpscare every 30-90 seconds
-    setTimeout(triggerJumpScare, 30000 + Math.random() * 60000);
+    setTimeout(triggerJumpScare, 20000 + Math.random() * 30000);
 
     // button event listeners
     // Disrupt Data Stream
