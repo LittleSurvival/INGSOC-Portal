@@ -411,7 +411,8 @@ body {
 
 body {
     background: black;
-    overflow: hidden;
+    overflow-y: auto;
+    height: auto;
     color: white;
     font-family: "OCR A Std", monospace;
 }
