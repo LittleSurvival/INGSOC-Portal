@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showcase - Dystopian Cyber-Industrial Interface</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <canvas id="background-canvas"></canvas>
+    <div id="jumpscare" style="display: none;">
+        <img src="../assets/images/eye.jpg" alt="Jumpscare">
+    </div>
+    <audio id="scare-sound" src="https://www.soundjay.com/mechanical/camera-shutter-click-01.wav" preload="auto"></audio>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="ministries.html">Ministries</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="security.html">Security</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="showcase.html" class="active">Showcase</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="crt-flicker"></div>
+        <div class="scanlines"></div>
+        <section class="showcase-section">
+            <div class="table-styler">
+                <h2>Ministry of Truth: Data Rectification</h2>
+                <table id="styler-table">
+                    <thead>
+                        <tr>
+                            <th>Citizen ID</th>
+                            <th>Last Known Location</th>
+                            <th>Charge</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#849-A</td>
+                            <td>Victory Square</td>
+                            <td>Thoughtcrime</td>
+                            <td>UNPERSON</td>
+                        </tr>
+                        <tr>
+                            <td>#734-C</td>
+                            <td>Ministry of Love</td>
+                            <td>Malreporting</td>
+                            <td>REEDUCATED</td>
+                        </tr>
+                        <tr>
+                            <td>#621-B</td>
+                            <td>Prole Sector 4</td>
+                            <td>Ownlife</td>
+                            <td>GOODTHINKFUL</td>
+                        </tr>
+                        <tr>
+                            <td>#952-D</td>
+                            <td>Chestnut Tree Cafe</td>
+                            <td>Memory non-compliance</td>
+                            <td>VAPORIZED</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="controls">
+                    <button id="disrupt-btn">Disrupt Data Stream</button>
+                    <button id="redact-btn">Toggle Redaction</button>
+                    <button id="export-btn">Export Records</button>
+                    <button id="report-btn">Report Deviation</button>
+                    <hr>
+                    <h3>Table Styler Controls</h3>
+                    <button id="width-200">Width 200px</button>
+                    <button id="width-500">Width 500px</button>
+                    <button id="border-1">Border 1px</button>
+                    <button id="border-10">Border 10px</button>
+                    <button id="border-20">Border 20px</button>
+                    <button id="bg-color-cycle">Cycle Background</button>
+                    <button id="reset-style">Reset Style</button>
+                </div>
+            </div>
+            <div class="polaroid-switcher">
+                <h2>Thought Police: Surveillance Archive</h2>
+                <div class="polaroid-frame">
+                    <img id="polaroid-img" src="../assets/images/show1.jpg" alt="Surveillance Image 1">
+                    <p id="image-counter">File: 734-C</p>
+                </div>
+                <div class="controls">
+                    <button id="prev-btn">Previous</button>
+                    <button id="next-btn">Next</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; Year 1984. All Rights Reserved. Privacy is a privilege, not a right. | <a href="legal.html">Legal Notice</a></p>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
